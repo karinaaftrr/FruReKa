@@ -1,0 +1,27 @@
+Classification Report MobileNetV1
+=================================
+
+               precision    recall  f1-score   support
+
+  freshapples       0.97      0.99      0.98       395
+  freshbanana       1.00      1.00      1.00       381
+ freshoranges       1.00      0.97      0.98       388
+ rottenapples       0.99      0.99      0.99       601
+ rottenbanana       1.00      1.00      1.00       530
+rottenoranges       0.98      0.98      0.98       403
+
+     accuracy                           0.99      2698
+    macro avg       0.99      0.99      0.99      2698
+ weighted avg       0.99      0.99      0.99      2698
+
+
+Confusion Matrix
+================
+[[392   0   0   3   0   0]
+ [  0 381   0   0   0   0]
+ [  5   0 377   0   0   6]
+ [  6   0   0 594   0   1]
+ [  0   1   0   0 529   0]
+ [  2   0   1   5   0 395]]
+
+Test Accuracy: 98.89%
